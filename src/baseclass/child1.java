@@ -9,7 +9,7 @@ public class child1 extends Parent {
    @Test(description="This case is for valid crendentails")
 	public  void ch1() {
 	        driver.findElement(By.xpath(".//button[text()='Click here to Login']")).click();
-			driver.findElement(By.xpath(".//input[@type='text']")).sendKeys("Sandy");
+			driver.findElement(By.xpath(".//input[@type='text']")).sendKeys("Sandy123");
 			 Reporter.log("----Login -----",true);
 			}
    
