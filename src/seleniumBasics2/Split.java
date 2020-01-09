@@ -1,4 +1,6 @@
-package seleniumBasics2;
+	package seleniumBasics2;
+
+import java.util.ArrayList;
 
 public class Split {
 
@@ -7,6 +9,7 @@ public class Split {
 		String name = "my name is Dileep";
 
 		String[] toolname = name.split(" ");
+		
 
 		for (int i = 0; i < toolname.length; i++) {
 			System.out.println(toolname[i]);

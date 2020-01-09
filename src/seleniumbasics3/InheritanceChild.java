@@ -18,6 +18,6 @@ public class InheritanceChild extends InheritanceParent {
 	 
 	 public void  div()
 	 {
-		 System.out.println("this is division");
+		 System.out.println("this is division in child");
 	 }
 }

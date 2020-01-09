@@ -2,11 +2,11 @@ package Basics;
 
 import org.apache.commons.lang3.RandomStringUtils;
 
-public class randomstrings {
+public class random_strings {
 	
 	public static void main(String[] args) {
 		
-		randomstrings n = new randomstrings();
+		random_strings n = new random_strings();
 		String St=n.randomstring();
 		int num=Integer.parseInt(n.randomnumber());
 		System.out.println(num);

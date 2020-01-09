@@ -4,7 +4,7 @@ public class Switch {
 
 	public static void main(String[] args) {
 		
-		int marks=10;
+		int marks=25;
 		
 		switch(marks)
 		

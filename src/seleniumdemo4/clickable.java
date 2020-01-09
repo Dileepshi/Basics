@@ -6,7 +6,7 @@ import org.testng.annotations.Test;
 
 import library.ClickElement;
 
-public class Element_not_clickable {
+public class clickable {
 
 	@Test
 	public void notclickable() {

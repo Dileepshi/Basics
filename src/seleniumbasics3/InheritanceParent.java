@@ -9,7 +9,7 @@ public class InheritanceParent {
 	// child class reference and child class object - can access all methods of base and child
 	// base class reference and base class object - can access  methods of base only
 	// base class reference and child class object - can access  methods of base only
-	// child class reference and child class object - invalid scenario
+	// child class reference and parent class object - invalid scenario
 	
 	 public void  add()
 	 {
@@ -19,6 +19,10 @@ public class InheritanceParent {
 	 public void  sub()
 	 {
 		 System.out.println("this is subtraction");
+	 }
+	 public void  div()
+	 {
+		 System.out.println("this is division in parent");
 	 }
 
 }

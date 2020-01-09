@@ -1,0 +1,28 @@
+package seleniumdemo4;
+
+import java.util.concurrent.TimeUnit;
+
+import org.openqa.selenium.By;
+import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.testng.annotations.Test;
+
+public class StaleElementDemo {
+	
+	//Stale Element means an old element or no longer available element.
+	
+	@Test
+	public void testMethod() throws InterruptedException {
+		System.setProperty("webdriver.chrome.driver",
+				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
+		WebDriver driver = new ChromeDriver();
+		driver.manage().timeouts().implicitlyWait(3, TimeUnit.SECONDS);
+		driver.get("https://learn.letskodeit.com/p/practice");
+		WebElement checkboxElement = driver.findElement(By.id("bmwcheck"));
+		
+		// here DOM gets cleared. So make sure the instance of the object is there before it is used
+		driver.get(driver.getCurrentUrl());
+		checkboxElement.click();
+	}
+}

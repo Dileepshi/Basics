@@ -11,6 +11,7 @@ public class SoftAssertDemo {
 		
 		SoftAssert ass = new SoftAssert();
 		ass.assertEquals(11, 12);
+		ass.assertTrue(false);
 		System.out.println("continue the soft case");	
 		ass.assertAll();
 		//Soft Assert – Soft Assert collects errors during @Test. 

@@ -1,10 +1,9 @@
 package baseclass;
 
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.Reporter;
 import org.testng.annotations.AfterTest;
-import org.testng.annotations.BeforeClass;
 import org.testng.annotations.BeforeTest;
 
 public class Parent  {
@@ -15,8 +14,8 @@ WebDriver driver;
 	//@BeforeClass //  will run only once for all the @Tests in child
 	public void setup(){
 		
-		System.setProperty("webdriver.gecko.driver", "C:\\selenium-java-3.141.59\\geckodriver-v0.23.0-win64\\geckodriver.exe");
-	    driver=new FirefoxDriver();
+		System.setProperty("webdriver.chrome.driver", "D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver.exe");
+	    driver=new ChromeDriver();
 		driver.manage().window().maximize();
         driver.get("https://seleniumpractise.blogspot.com/2016/11/handle-bootstrap-model-dialog-in.html");
         Reporter.log("---- Browser Started -----",true);

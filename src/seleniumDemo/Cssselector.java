@@ -19,9 +19,13 @@ public class Cssselector {
 		//.inputtext         -- class name
 		//#email             -- id 
 		//input[id*='em']  --  this * acts as contains 
-		//input[id↑='em']  --- this ↑ acts as start-with 
+		//input[id^='em']  --- this ^	 acts as start-with 
 		//input[id$='login']  --  this $ is for ends - with
 		//input[type='text'][id='u_0_t']
+		//class and id attributes can be given
+		// #id.class.class#id
+		// if there is space in class attribute value, it should be considered as 2  classes
+		
 		
 		//"font:contains("password")"
 		
@@ -29,6 +33,7 @@ public class Cssselector {
 		//  [class='datepicker-days'] [class='datepicker-switch']
 		
 		// for tr/td[2] - in css selector tr td:nth-child(2)
+		//WebElement cell = driver.findElement(By.cssSelector("table#items tbody tr:nth-child(2) td"));
 		
 		
 		
