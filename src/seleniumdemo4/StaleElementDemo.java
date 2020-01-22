@@ -10,7 +10,9 @@ import org.testng.annotations.Test;
 
 public class StaleElementDemo {
 	
-	//Stale Element means an old element or no longer available element.
+	//1.Stale Element means an old element or no longer available element.
+	// 2.There might be elements on a page which gets refreshed by AJAX calls. here DOM (document object model) would have
+	// created the id of the element (ex:13334343) , where when it gets refreshed DOM wil not be able to find the id and element gets stale 
 	
 	@Test
 	public void testMethod() throws InterruptedException {
