@@ -19,7 +19,7 @@ public class Explicittime {
 		driver.findElement(By.xpath(".//button[text()='Click me to start timer']")).click();
 		WebDriverWait wait  = new WebDriverWait(driver , 30);
 		 WebElement ele = wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath(".//p[text()='WebDriver']]")));// this element displays slowly on UI
-		
+
 		
 		Boolean Status =ele.isDisplayed();
 		if(Status)

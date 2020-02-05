@@ -5,16 +5,16 @@ import java.util.List;
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
-import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.Test;
 
 public class Webtable {
 
 	@Test
 	public void multipledemo() throws InterruptedException {
-		System.setProperty("webdriver.gecko.driver",
-				"C:\\selenium-java-3.141.59\\geckodriver-v0.23.0-win64\\geckodriver.exe");
-		WebDriver driver = new FirefoxDriver();
+		System.setProperty("webdriver.chrome.driver",
+				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
+		WebDriver driver = new ChromeDriver();
 
 		driver.get("https://www.redbus.in/");
 		driver.manage().window().maximize();

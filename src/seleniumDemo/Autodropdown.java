@@ -11,10 +11,11 @@ public class Autodropdown {
 
 	// driver.close(); will close the current tab
 	// drivet.quit(); will close all the tabs
+	//Element can be located from the HTmL DOM - Document object model
 
 	public static void main(String[] args) throws InterruptedException {
 
-		System.setProperty("webdriver.chrome.driver","D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver.exe");
+		System.setProperty("webdriver.chrome.driver","D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
 		WebDriver driver = new ChromeDriver();
 		driver.get("https://www.makemytrip.com/");
 		WebElement source = driver.findElement(By.id("hp-widget__sfrom"));

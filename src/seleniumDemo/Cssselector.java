@@ -3,7 +3,8 @@ package seleniumDemo;
 public class Cssselector {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+		
+		// this is called Cascading style sheets
 		//Faster than Xpath
 		//id - #
 		//class name -  .

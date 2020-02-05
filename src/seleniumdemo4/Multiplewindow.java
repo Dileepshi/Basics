@@ -5,6 +5,7 @@ import java.util.Set;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.testng.annotations.Test;
 
@@ -16,9 +17,8 @@ public class Multiplewindow {
 
 	@Test
 	public void TestPopUp() throws InterruptedException {
-		System.setProperty("webdriver.gecko.driver",
-				"C:\\selenium-java-3.141.59\\geckodriver-v0.23.0-win64\\geckodriver.exe");
-		WebDriver driver = new FirefoxDriver();
+		System.setProperty("webdriver.chrome.driver", "D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
+		WebDriver driver = new ChromeDriver();
 		driver.manage().window().maximize();
 
 		driver.get("http://naukri.com");
@@ -30,7 +30,7 @@ public class Multiplewindow {
 		int Count = allwindows.size();
 		System.out.println("Size of childs" + Count);
 
-		for (String child : allwindows) {
+		for (String child : allwindows	) {
 			if (!parent.equalsIgnoreCase(child)) {
 				driver.switchTo().window(child);
 				Thread.sleep(3000);

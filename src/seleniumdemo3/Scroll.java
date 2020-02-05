@@ -2,6 +2,7 @@ package seleniumdemo3;
 
 import org.openqa.selenium.JavascriptExecutor;
 import org.openqa.selenium.WebDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.testng.annotations.Test;
 
@@ -11,9 +12,9 @@ public class Scroll {
 	public void scrollpage() throws Throwable {
 		// javascript executor is an interface helps to run javascript in
 		// selenium
-		System.setProperty("webdriver.gecko.driver",
-				"C:\\selenium-java-3.141.59\\geckodriver-v0.23.0-win64\\geckodriver.exe");
-		WebDriver driver = new FirefoxDriver();
+		System.setProperty("webdriver.chrome.driver",
+				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
+		WebDriver driver = new ChromeDriver();
 		driver.manage().window().maximize();
 		driver.get("http://jqueryui.com");
 		Thread.sleep(5000);

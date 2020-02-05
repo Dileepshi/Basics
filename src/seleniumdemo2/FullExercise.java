@@ -3,14 +3,16 @@ package seleniumdemo2;
 import org.openqa.selenium.By;
 
 import org.openqa.selenium.WebDriver;
-
+import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 
 public class FullExercise {
 
 	public static void main(String[] args) throws InterruptedException {
 
-		WebDriver driver = new FirefoxDriver();
+		System.setProperty("webdriver.chrome.driver",
+				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
+		WebDriver driver = new ChromeDriver();
 
 		// Is displayed is used when particular object is in code base but it is
 		// in visible mode or not
@@ -19,7 +21,7 @@ public class FullExercise {
 
 		System.out.println(" Before clikcing on Multi city Radio button");
 
-		System.out.println(driver.findElement(By.xpath(".//*[@id='return_date_sec']")).isDisplayed());
+		System.out.println(driver.findElement(By.cssSelector("#departure")).isDisplayed());
 
 		// driver.findElement(By.xpath(".//*[@id='multi_city_button']/span")).click();
 

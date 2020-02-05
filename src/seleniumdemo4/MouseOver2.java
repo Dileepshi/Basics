@@ -13,7 +13,7 @@ public class MouseOver2 {
 
 	@Test
 	public void test() throws Exception {
-		System.setProperty("webdriver.chrome.driver", "D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver.exe");
+		System.setProperty("webdriver.chrome.driver", "D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
 		WebDriver driver = new ChromeDriver();
 		driver.manage().window().maximize();
 		driver.get("https://mdbootstrap.com/docs/jquery/forms/multiselect/");

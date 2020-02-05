@@ -33,6 +33,7 @@ public class ElementNotclickableExecption_Example {
 		}
 		WebElement loginButtonJS = driver.findElement(By.xpath("//input[@value='Login']"));
 		js.executeScript("arguments[0].click();", loginButtonJS);
+		
 	}
 
 }

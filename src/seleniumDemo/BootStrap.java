@@ -19,7 +19,7 @@ public class BootStrap { // this is a dropdown which is not a select type
 		driver.findElement(By.xpath(".//*[@id='menu1']")).click();
 		List<WebElement> allmenus = driver.findElements(By.xpath("//ul[@class='dropdown-menu']//li/a"));
 
-		for (int i = 0; i < allmenus.size(); i++) {	
+		for (int i = 0; i < allmenus.size(); i++) {
 			WebElement elem = allmenus.get(i);
 
 			String innerhtml = elem.getAttribute("innerHTML");

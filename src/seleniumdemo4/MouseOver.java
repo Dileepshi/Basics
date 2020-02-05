@@ -6,6 +6,7 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.Keys;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
+import org.openqa.selenium.chrome.ChromeDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
 import org.openqa.selenium.interactions.Actions;
 
@@ -19,20 +20,23 @@ public class MouseOver {
 	// slider
 	// resizable
 
-	public static void main(String[] args) {
-		System.setProperty("webdriver.gecko.driver",
-				"C:\\selenium-java-3.141.59\\geckodriver-v0.23.0-win64\\geckodriver.exe");
-		WebDriver driver = new FirefoxDriver();
+	public static void main(String[] args) throws InterruptedException {
+		System.setProperty("webdriver.chrome.driver",
+				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
+		WebDriver driver = new ChromeDriver();
 		driver.manage().window().maximize();
 		driver.get("http://seleniumpractise.blogspot.com/2016/08/how-to-perform-mouse-hover-in-selenium.html");
-		WebElement ele = driver.findElement(By.xpath("//button[text()='Automation Tools']"));
+		driver.switchTo().frame("comment-editor");
+		//WebElement ele = driver.findElement(By.xpath("//button[text()='Automation Tools']"));
+		Thread.sleep(2000);
+		WebElement ele1towrite = driver.findElement(By.xpath("//*[@class='commentBodyContainer']"));
 		Actions act = new Actions(driver);
-		act.moveToElement(ele).build().perform();
+		//act.moveToElement(ele).build().perform();
 		// incase if we have move to 3 elements via mouse over, it can be performed
 		// act.moveToElement(ele).moveToElement(ele2)..moveToElement(ele3).build().perform();
 		List<WebElement> lists = driver.findElements(By.xpath(".//div[@class='dropdown-content']//a"));
 		// 1. Below is to type characters in Caps ,  The KeyDown event is triggered when the user presses a Key.
-		//act.moveToElement(someelement).click().keyDown(Keys.SHIFT).sendKeys("Hello").build().perform();
+		act.moveToElement(ele1towrite).click().keyDown(Keys.SHIFT).sendKeys("Hello").build().perform();
 		// 2. Below is to Select the entire text
 		// act.moveToElement(someelement).click().keyDown(Keys.SHIFT).sendKeys("Hello").doubleClick().build().perform();
 		// 3. Below is to right click on a specific element

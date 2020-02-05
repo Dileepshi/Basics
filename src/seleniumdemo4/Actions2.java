@@ -29,7 +29,7 @@ public class Actions2 {
 		Actions act=new Actions(driver);
 		 
 		act.contextClick(driver.findElement(By.xpath("//a[@href='https://www.google.com/setprefs?sig=0_Wzz5lSCYejSqk4_MKmaPt2mKg6M%3D&hl=hi&source=homepage&sa=X&ved=0ahUKEwjInO28t9rlAhVCiXAKHXsBBw0Q2ZgBCA4']")))
-		.sendKeys(Keys.ARROW_DOWN).sendKeys(Keys.ARROW_DOWN).sendKeys(Keys.ENTER).build().perform();
+		.sendKeys(Keys.ARROW_DOWN).sendKeys(Keys.ARROW_UP).sendKeys(Keys.ENTER).build().perform();
 //Note- Any method of Actions class we need to call perform () method otherwise we will get an exception. 
 		//If we have series of action in our script using Actions class then we have to call build().perform() method.
 	}

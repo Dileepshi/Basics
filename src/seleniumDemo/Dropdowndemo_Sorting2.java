@@ -29,15 +29,15 @@ public class Dropdowndemo_Sorting2 {
 		//we can't take the list of webelements and put it in an String array like below
 		// you should take the strings of the webelements and add in the String array
 		//List<WebElement> originallists = new ArrayList<>(month_list);
-		List<String> originallists1 = new ArrayList<>();
+		List<String> originallists = new ArrayList<>();
 		
-		for (WebElement e : month_list) {
+		for (WebElement ele : month_list) {
 			
-			 originallists1.add(e.getText());
+			 originallists.add(ele.getText());
 		}
 
 
-		System.out.println(" Sorting List is  " + originallists1);
+		System.out.println(" Sorting List is  " + originallists);
 
 	}
 }

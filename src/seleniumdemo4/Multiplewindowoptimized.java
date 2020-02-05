@@ -14,7 +14,7 @@ public class Multiplewindowoptimized {
 
 	public void Window() {
 
-		System.setProperty("webdriver.chrome.driver", "D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver.exe");
+		System.setProperty("webdriver.chrome.driver", "D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
 		WebDriver driver = new ChromeDriver();
 
 		driver.get("http://www.qaclickacademy.com/practice.php");
@@ -49,3 +49,4 @@ public class Multiplewindowoptimized {
 	}
 
 }
+	
