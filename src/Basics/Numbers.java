@@ -1,6 +1,4 @@
 package Basics;
-
-import java.text.NumberFormat;
 import java.text.ParseException;
 import java.util.Set;
 
@@ -12,8 +10,9 @@ public class Numbers {
 
 	public static void main(String[] args) throws ParseException {
 
-		System.setProperty("webdriver.chrome.driver", "D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver.exe");
+		System.setProperty("webdriver.chrome.driver", "D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver83.exe");
 		WebDriver driver = new ChromeDriver();
+		driver.get("https://www.google.com/");
 		Set<Cookie>cookies=driver.manage().getCookies();
 		
 		for (Cookie a : cookies) {

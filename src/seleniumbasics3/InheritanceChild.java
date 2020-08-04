@@ -20,4 +20,5 @@ public class InheritanceChild extends InheritanceParent {
 	 {
 		 System.out.println("this is division in child");
 	 }
+	 
 }

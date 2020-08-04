@@ -15,7 +15,8 @@ public class Utility {
 			TakesScreenshot ts = (TakesScreenshot) driver;
 			File source = ts.getScreenshotAs(OutputType.FILE);
 			Files.copy(source, new File("./Screenshots/" + screeshotname + ".png"));
-			//FileHandler.copy(source, new File("./Screenshots/" + screeshotname + ".png"));
+			// FileHandler.copy(source, new File("./Screenshots/" + screeshotname +
+			// ".png"));
 			System.out.println("screenshot taken");
 		} catch (Exception e) {
 			// TODO Auto-generated catch block

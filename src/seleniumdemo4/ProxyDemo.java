@@ -1,14 +1,11 @@
 package seleniumdemo4;
 	
-
 import org.openqa.selenium.Proxy;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.firefox.FirefoxDriver;
-import org.openqa.selenium.firefox.FirefoxProfile;
 import org.openqa.selenium.remote.CapabilityType;
 import org.openqa.selenium.remote.DesiredCapabilities;
 
-import Flash.FlashObjectWebDriver;
  
 public class ProxyDemo {
  

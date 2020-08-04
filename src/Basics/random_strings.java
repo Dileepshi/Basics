@@ -9,8 +9,9 @@ public class random_strings {
 		random_strings n = new random_strings();
 		String St=n.randomstring();
 		int num=Integer.parseInt(n.randomnumber());
-		System.out.println(num);
 		System.out.println(St);
+		System.out.println(num);
+		
 	}
 	
 	
@@ -21,7 +22,7 @@ public class random_strings {
 	}
 	
 	public String randomnumber() {
-		String randomNumber = RandomStringUtils.randomNumeric(1);
+		String randomNumber = RandomStringUtils.randomNumeric(2);
 		return randomNumber;
 
 	}

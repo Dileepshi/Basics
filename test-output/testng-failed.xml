@@ -3,11 +3,11 @@
 <suite guice-stage="DEVELOPMENT" name="Failed suite [Default suite]">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="seleniumdemo5.Headless">
+      <class name="seleniumdemo5.RobotDemo2">
         <methods>
-          <include name="headlessdemo"/>
+          <include name="execution1"/>
         </methods>
-      </class> <!-- seleniumdemo5.Headless -->
+      </class> <!-- seleniumdemo5.RobotDemo2 -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

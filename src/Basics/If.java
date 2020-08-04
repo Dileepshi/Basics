@@ -4,13 +4,15 @@ public class If {
 
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
-		int a=11;
+		int a=9;
 		if (a<10)
 			
 		{
-			System.out.println("its greater");
+			System.out.println("its greater and its value is "+ a);
+			
 		}
-       if (a<12)
+		else
+			if (a<12)
 			
 		{
 			System.out.println("its lesser");

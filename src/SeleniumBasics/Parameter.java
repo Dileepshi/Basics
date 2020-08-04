@@ -7,7 +7,6 @@ public class Parameter {
 		Parameter par = new Parameter();
 		par.sum1(10, 15);
 		par.sub1(12.5, 13.5);
-
 	}
 
 	public void sum1(int a, int b) {

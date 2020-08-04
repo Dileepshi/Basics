@@ -4,14 +4,14 @@ public class Dowhile {
 
 	public static void main(String[] args) {
 		// this executes at least once
-		int ticket = 10;
+		int ticket = 18;
 		
 		do{
 			System.out.println("ticket is " + ticket);
 			ticket++;
 		} 
 		
-		while (ticket<=15);
+		while (ticket<=25);
 
 	}
 

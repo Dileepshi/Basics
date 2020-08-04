@@ -7,7 +7,7 @@ public class random_strings2 {
 		System.out.println("started");
 
 		StringBuilder sb = new StringBuilder();
-		String characters = "abcdef";
+		String characters = "abcdefdfghjcvbjncvgbhjn";
 		for (int i = 0; i < 10; i++) {
 			int index = (int) (Math.random());
 			sb.append(characters.charAt(index));

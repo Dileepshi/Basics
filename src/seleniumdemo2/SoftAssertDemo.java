@@ -16,8 +16,8 @@ public class SoftAssertDemo {
 		ass.assertAll();
 		//Soft Assert – Soft Assert collects errors during @Test. 
 		//Soft Assert does not throw an exception when an assert fails and would continue with the next step after the assert statement.
-//If there is any exception and you want to throw it then you need to use assertAll() method as a last statement in the @Test and test suite again continue with next @Test as it is.
-
+//If there is any exception and you want to throw it then you need to use assertAll() method as a last statement in the @Test 
+//if u dont use assertall() when error is there , it will pass the test. So use it for better results
 
 		
 	}

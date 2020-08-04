@@ -4,7 +4,7 @@ import java.io.IOException;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.firefox.FirefoxDriver;
+import org.openqa.selenium.chrome.ChromeDriver;
 import org.testng.annotations.Test;
 
 public class FrameDemo {
@@ -19,8 +19,8 @@ public class FrameDemo {
 	@Test
 	public void Demo() throws IOException, InterruptedException {
 		System.setProperty("webdriver.chrome.driver",
-				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver.exe");
-		WebDriver driver = new FirefoxDriver();
+				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver81.exe");
+		WebDriver driver = new ChromeDriver();
 		driver.manage().window().maximize();
 		driver.get("http://demo.guru99.com/test/guru99home/");
 		int size = driver.findElements(By.tagName("iframe")).size();

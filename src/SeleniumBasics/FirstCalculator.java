@@ -8,8 +8,8 @@ public class FirstCalculator {
 public static void main(String[] args) {
 		
 		//Class is an example for encapsulation.
-		//class is to create  objects which defines its properties and behaviours
-		//methods are block of statments to perform a task , we can resuse this method by calling them
+		//class is to create  objects which defines its properties and behaviors
+		//methods are block of statements to perform a task , we can reuse this method by calling them
 		//non static methods can be called using objects
 		//static methods can be called directly using class names.
 		

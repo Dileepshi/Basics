@@ -17,7 +17,7 @@ public class StaleElementDemo {
 	@Test
 	public void testMethod() throws InterruptedException {
 		System.setProperty("webdriver.chrome.driver",
-				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
+				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver83.exe");
 		WebDriver driver = new ChromeDriver();
 		driver.manage().timeouts().implicitlyWait(3, TimeUnit.SECONDS);
 		driver.get("https://learn.letskodeit.com/p/practice");
