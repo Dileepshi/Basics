@@ -22,5 +22,6 @@
 	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/XSLT Report/XSLT Report/lib/saxon-8.7.jar"/>
 	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/XSLT Report/XSLT Report/lib/SaxonLiaison.jar"/>
 	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/Flash.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-htmlunit-driver-2.52.0.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>
