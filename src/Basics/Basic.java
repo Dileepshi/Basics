@@ -10,7 +10,7 @@ public class Basic {
 		String data = "abcdef";
 		String dataremovingsubstrings = data.substring(1, 2);
 		System.out.println(dataremovingsubstrings);
-//new added again
+//new added again1
 	}
 
 }
