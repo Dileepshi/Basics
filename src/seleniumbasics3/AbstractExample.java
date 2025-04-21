@@ -1,6 +1,6 @@
 package seleniumbasics3;
 
-abstract class AbstractExample {
+ abstract class AbstractExample {
 	
 	//An abstract class is a class that is declared with abstract keyword.
 		//An abstract method is a method that is declared without an implementation.

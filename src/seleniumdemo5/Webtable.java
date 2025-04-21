@@ -12,7 +12,7 @@ public class Webtable {
 	@Test
 	public void multipledemo() throws InterruptedException {
 		System.setProperty("webdriver.chrome.driver",
-				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
+				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver85.exe");
 		WebDriver driver = new ChromeDriver();
 
 		driver.get("https://www.redbus.in/");
@@ -25,9 +25,8 @@ public class Webtable {
 		driver.findElement(By.xpath(".//div[@id='rb-calendar_onward_cal']/table[1]/tbody/tr[5]/td[5]")).click();
 		// this is to get all the web elements and click on a particular date
 		List<WebElement> numbers = driver.findElements(By.xpath(".//div[@id='rb-calendar_onward_cal']/table[1]//td"));
-		for (int i = 0; i < numbers.size(); i++)
-
-		{
+		for (int i = 0; i < numbers.size(); i++){
+			
 			String name = numbers.get(i).getText();
 			if (name.equalsIgnoreCase("31")) {
 				numbers.get(i).click();

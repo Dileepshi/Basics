@@ -27,7 +27,7 @@ public class DifferentXpaths {
        
 		
 		// use this URL To test : http://seleniumpractise.blogspot.com/ // Example below
-		////*[@id='tools1']//following::a[contains(@href,'plus')][@class='g-profile'][@title='author profile'][1]
+		////*[@id='tools1']//following::a[contains(@href,'profile')][@class='g-profile'][@title='author profile'][1]
 		
 		//below desendant will be helpful to get the childs of an element;Example used here is for google
 		////ul[@role='listbox']//li/descendant::div[@class='sbl1']
@@ -41,10 +41,13 @@ public class DifferentXpaths {
 
 	// preceding - this is quiet opposite to following -
 	// following-sibling - this will get the following tag name of same tag name
+		
+		
+   // if there are 2 elements on a page with same xpath , then use this -- > Capture group
+		
+		// (div[@class='content']/ul[@id='tent'])[1]
 
-		
-		
-		
+	
 		
 	}
 

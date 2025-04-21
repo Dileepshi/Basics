@@ -1,4 +1,4 @@
-	package seleniumBasics2;
+package seleniumBasics2;
 
 import java.util.ArrayList;
 

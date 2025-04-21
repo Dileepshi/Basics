@@ -13,7 +13,7 @@ public class Chrome_Extensions {
 	public static void main(String[] args) {
 		// TODO Auto-generated method stub
 		System.setProperty("webdriver.chrome.driver",
-				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
+				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver85.exe");
 		
 		// got to extensions in chrome settings -->click developer mode , here u can see all the ids of extensions
 		//C:\Users\dileep.ks\AppData\Local\Google\Chrome\User Data\Default\Extensions\

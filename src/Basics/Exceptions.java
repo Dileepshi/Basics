@@ -9,7 +9,7 @@ public class Exceptions {
 		} catch (Exception e) {
 			// TODO Auto-generated catch block
 			e.printStackTrace();
-			e.getMessage();
+			System.out.println(e.getMessage());
 		}
 		System.out.println("Next Step");
 		

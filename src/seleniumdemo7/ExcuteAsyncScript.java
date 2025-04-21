@@ -12,7 +12,7 @@ public class ExcuteAsyncScript {
 	@Test
 	public void Login() {
 
-		System.setProperty("webdriver.chrome.driver", "D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
+		System.setProperty("webdriver.chrome.driver", "D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver.exe");
 		WebDriver driver = new ChromeDriver();
 		JavascriptExecutor js = (JavascriptExecutor) driver;
 
@@ -27,6 +27,7 @@ public class ExcuteAsyncScript {
 
 		// Declare and set the start time
 		long start_time = System.currentTimeMillis();
+
 
 		// Call executeAsyncScript() method to wait for 5 seconds
 		js.executeAsyncScript("window.setTimeout(arguments[arguments.length - 1], 5000);");

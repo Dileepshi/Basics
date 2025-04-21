@@ -12,7 +12,7 @@ public class ParameterReturn {
 		
 		par.sub(12.5, 13.5);//----------------------2 
 		
-		double subs= par1.sub1(25.5, 35.8);
+		double subs= par1.sub1(25, 35.8);
 		System.out.println(subs);//-----------------3
 		}
 	

@@ -4,14 +4,14 @@ public class Arrays {
 
 	// array is the collection of similar data type
 
-	// syntax - datatype arrayname[] = new datatype[size] ;
+	// syntax - datatype[] arrayname = new datatype[size] 
 	// index starts with zero
 	// limitation of array - index
 	// limitation of type
 
 	public static void main(String[] args) {
 
-		int student_id[] = new int[5];
+		int[] student_id = new int[5];
 
 		student_id[0] = 10;
 		student_id[1] = 20;

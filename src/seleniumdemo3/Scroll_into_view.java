@@ -14,13 +14,13 @@ public class Scroll_into_view {
 		// javascript executor is an interface helps to run java script in selenium
 
 		System.setProperty("webdriver.chrome.driver",
-				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
+				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver83.exe");
 		WebDriver driver = new ChromeDriver();
 		driver.manage().window().maximize();
 		driver.get("http://manos.malihu.gr/repository/custom-scrollbar/demo/examples/complete_examples.html");
 
 		JavascriptExecutor je = (JavascriptExecutor) driver;
-		WebElement element = driver.findElement(By.xpath(".//*[@id='mCSB_3_container']/p[3]"));
+		WebElement element = driver.findElement(By.xpath("//*[@id='mCSB_9_container']/ul/li[1]/h2"));
 		je.executeScript("arguments[0].scrollIntoView(true);", element);
 		System.out.println("Text is " + element.getText());
 

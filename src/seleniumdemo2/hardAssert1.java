@@ -9,10 +9,10 @@ import org.testng.annotations.Test;
 public class hardAssert1 {
 	@Test
 	public void test1(){
-		WebDriver driver =new ChromeDriver();
+		//WebDriver driver =new ChromeDriver();
 		String hello="Dileep";
 		Assert.assertTrue(hello.contains("Dilee"),"---not matching---");
-		Assert.assertTrue(driver.findElement(By.id("hp-widget__sfrom")).isSelected());//usually use for checkboxes if they are checked.
+		//Assert.assertTrue(driver.findElement(By.id("hp-widget__sfrom")).isSelected());//usually use for checkboxes if they are checked.
 		}
 	@Test
 	public void test2(){

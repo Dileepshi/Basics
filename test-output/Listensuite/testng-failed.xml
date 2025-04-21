@@ -8,7 +8,6 @@
     <classes>
       <class name="seleniumdemo6.ListenerCase">
         <methods>
-          <include name="Case"/>
           <include name="Case1"/>
         </methods>
       </class> <!-- seleniumdemo6.ListenerCase -->

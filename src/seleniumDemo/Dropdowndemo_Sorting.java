@@ -15,7 +15,7 @@ public class Dropdowndemo_Sorting {
 	@Test
 	public void selectvalues() throws InterruptedException {
 		System.setProperty("webdriver.chrome.driver",
-				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver83.exe");
+				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver.exe");
 		WebDriver driver = new ChromeDriver();
 		driver.get("https://www.facebook.com/");
 		WebElement daydrop = driver.findElement(By.id("month"));
@@ -34,6 +34,7 @@ public class Dropdowndemo_Sorting {
 		List<String> tempList = new ArrayList<>();
 		List<WebElement> month_list = sel.getOptions();
 		int totalmonths = month_list.size();
+		
 		Assert.assertEquals(totalmonths, 13);
 
 		for (WebElement ele : month_list) {

@@ -2,7 +2,7 @@ package seleniumBasics2;
 
 public class Strings {
 
-	public static void main(java.lang.String[] args) {
+	public static void main(String[] args) {
 
 
 		String name = "Learning Automation";

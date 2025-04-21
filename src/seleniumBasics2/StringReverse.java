@@ -10,7 +10,7 @@ public class StringReverse {
 
 		int lengthOfString = splitstring.length;
 
-		for (int i = lengthOfString - 1; i >= 0; i--) {
+		for (int i = lengthOfString-1 ; i >= 0; i--) {
 
 			System.out.print(splitstring[i]);
 

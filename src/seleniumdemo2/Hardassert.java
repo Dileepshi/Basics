@@ -10,6 +10,7 @@ public class Hardassert {
 		Assert.assertEquals(10, 10); // hard assertion
 		Assert.assertEquals(20, 30, " ---value does not match check with them----");// this msg will display only when
 																					// assert fails
+		//Assert.assertEquals(true, false);
 		// 2 types of assert - hard assert and Soft Assert
 	}
 

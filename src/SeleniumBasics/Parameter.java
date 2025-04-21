@@ -6,7 +6,7 @@ public class Parameter {
 
 		Parameter par = new Parameter();
 		par.sum1(10, 15);
-		par.sub1(12.5, 13.5);
+		par.sub1(12, 13.5);
 	}
 
 	public void sum1(int a, int b) {
@@ -14,7 +14,7 @@ public class Parameter {
 		System.out.println("sum of numbers " + c);
 	}
 
-	public double sub1(double a, double b) {
+	public double sub1(int a, double b) {
 		double c1 = a - b;
 		return c1;
 	}

@@ -13,8 +13,7 @@ public class PrintRectangle {
 					// Print @ if this is first 
 					// row or last row. Or this 
 					// column is first or last. 
-					if (i == 0 || i == h-1 || 
-						j== 0 || j == w-1) 
+					if (i == 0 || i == h-1 || j== 0 || j == w-1) 
 					System.out.print("@"); 
 					else
 					System.out.print(" "); 
@@ -25,7 +24,7 @@ public class PrintRectangle {
 		// Driver code 
 		public static void main(String args[]) 
 		{ 
-			int h = 4, w = 5; 
+			int h = 10, w = 20; 
 			printRectangle(h, w) ; 
 		} 
 	} 

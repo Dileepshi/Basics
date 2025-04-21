@@ -12,16 +12,17 @@ public class Multiplewindow2 {
 
 	@Test
 	public void TestPopUp() throws InterruptedException {
-		System.setProperty("webdriver.chrome.driver", "D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
+		System.setProperty("webdriver.chrome.driver",
+				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
 		WebDriver driver = new ChromeDriver();
 		driver.manage().window().maximize();
 
 		driver.get("https://www.naukri.com/");
-		
+
 		// List is used for webelements and set is used in strings
-		//difference between set and List is
-		//List is collection of elements in an order.It allows duplicates
-		//Set is a collection of elements in a disorder. It does not allow duplicates
+		// difference between set and List is
+		// List is collection of elements in an order.It allows duplicates
+		// Set is a collection of elements in a disorder. It does not allow duplicates
 		Set<String> allwindows = driver.getWindowHandles();// this method will return string
 		ArrayList<String> tabs = new ArrayList<>(allwindows);
 		driver.switchTo().window(tabs.get(2));

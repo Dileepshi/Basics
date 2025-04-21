@@ -11,11 +11,11 @@ public class Runner {
 		// testng.xml
 		
 		ArrayList<String> ll = new ArrayList<String>();
-		ll.add("C:\\Users\\dileep.ks\\workspace\\Basics\\test-output\\SampleSuite\\testng-failed.xml");
+		ll.add("C:\\Users\\dileep.ks\\eclipse-workspace\\Basics-master\\Basics\\SampleTestcase.xml");
 		
-		TestNG failedCases = new TestNG();
-		failedCases.setTestSuites(ll);
-		failedCases.run();
+		TestNG cases = new TestNG();
+		cases.setTestSuites(ll);
+		cases.run();
 	}
 
 }

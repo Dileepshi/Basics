@@ -8,8 +8,10 @@ public class Basic {
 		System.out.println(a);
 
 		String data = "abcdef";
-		String dataremovingsubstrings = data.substring(1, 2);
+		String dataremovingsubstrings = data.substring(3,5);
+		String dataremovingsubstrings1 = data.substring(1,data.length()-1);
 		System.out.println(dataremovingsubstrings);
+		System.out.println(dataremovingsubstrings1);
 //new added again1
 	}
 

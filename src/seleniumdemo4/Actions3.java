@@ -26,6 +26,7 @@ public class Actions3 {
 		driver.findElement(By.className("gb_g")).sendKeys(Keys.chord(Keys.CONTROL , "a"));
 		//or
 		//driver.findElement(By.className("gb_g")).sendKeys(Keys.chord(Keys.CONTROL + "a"));
+	
        
 	}
 	@Test(enabled=false)

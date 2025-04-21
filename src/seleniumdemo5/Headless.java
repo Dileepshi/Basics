@@ -13,8 +13,9 @@ public class Headless {
 
 			
 			ChromeOptions options= new ChromeOptions();
-			options.addArguments("headless");
-			System.setProperty("webdriver.chrome.driver", "D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
+			options.addArguments("window-size=1400,800");
+			options.addArguments("Headless");
+			System.setProperty("webdriver.chrome.driver", "D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver.exe");
 
 			WebDriver driver = new ChromeDriver(options);
 			driver.get("https://www.facebook.com");

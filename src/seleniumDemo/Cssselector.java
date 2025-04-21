@@ -9,7 +9,7 @@ public class Cssselector {
 		//id - #
 		//class name -  .
 		//contains -  *
-		//starts with - ↑ 
+		//starts with - ^ 
 		//ends with - $ 
 		
 		//Examples :
@@ -30,13 +30,17 @@ public class Cssselector {
 		
 		//"font:contains("password")"
 		
+		
 		//parent child
 		//  [class='datepicker-days'] [class='datepicker-switch']
 		
 		// for tr/td[2] - in css selector tr td:nth-child(2)
 		//WebElement cell = driver.findElement(By.cssSelector("table#items tbody tr:nth-child(2) td"));
 		
-		
+		//use the below to find the dist code in dist hierarchy
+		//                 #grid_here>div.objbox tr:nth-child(2) td:nth-child(4)
+		// Xpath of same   //*[@id="grid_here"]/div[2]/tr[2]/td[4]
+	
 		
 	}
 

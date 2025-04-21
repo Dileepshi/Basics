@@ -4,7 +4,7 @@ public class Dowhile {
 
 	public static void main(String[] args) {
 		// this executes at least once
-		int ticket = 18;
+		int ticket = 27;
 		
 		do{
 			System.out.println("ticket is " + ticket);

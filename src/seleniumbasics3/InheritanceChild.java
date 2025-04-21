@@ -8,12 +8,15 @@ public class InheritanceChild extends InheritanceParent {
 		InheritanceParent obj2 = new InheritanceParent();// can access  methods of base only
 		InheritanceParent obj3 = new InheritanceChild();// can access  methods of base only
 		//InheritanceChild obj3 = new InheritanceParent();//invalid method
-	
+		obj2.div();
+		obj3.div();
+		
 	}
 
 	public void  mul()
 	 {
 		 System.out.println("this is mulitiplication");
+		 add();
 	 }
 	 
 	 public void  div()

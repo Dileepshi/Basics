@@ -17,6 +17,9 @@ public static void main(String[] args) {
 		FirstCalculator summing1 = new FirstCalculator();
 		summing.sum();
 		summing1.sub();
+		FirstCalculator.Div();
+	
+	
 		System.out.println(summing.x);
 		}
 	
@@ -36,9 +39,9 @@ public static void main(String[] args) {
 	}
 	public static void Div()
 	{
-		int a = 90;
-	    int b = 100;
+		int a = 15;
+	    int b = 10;
 	    int c=a%b;
-	    System.out.println("sub of numbers " + c );
+	    System.out.println("div of numbers " + c );
 	}
 }

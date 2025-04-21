@@ -15,13 +15,13 @@ public class MouseOver {
 	// Draganddrop
 	// Contextclick
 	// mouse over
-	// mouse right clikc
+	// mouse right click
 	// slider
 	// resizable
 
 	public static void main(String[] args) throws InterruptedException {
 		System.setProperty("webdriver.chrome.driver",
-				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
+				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver.exe");
 		WebDriver driver = new ChromeDriver();
 		driver.manage().window().maximize();
 		driver.get("http://seleniumpractise.blogspot.com/2016/08/how-to-perform-mouse-hover-in-selenium.html");
@@ -32,7 +32,7 @@ public class MouseOver {
 		Actions act = new Actions(driver);
 		//act.moveToElement(ele).build().perform();
 		// incase if we have move to 3 elements via mouse over, it can be performed
-		// act.moveToElement(ele).moveToElement(ele2)..moveToElement(ele3).build().perform();
+		// act.moveToElement(ele).moveToElement(ele2).moveToElement(ele3).build().perform();
 		List<WebElement> lists = driver.findElements(By.xpath(".//div[@class='dropdown-content']//a"));
 		// 1. Below is to type characters in Caps ,  The KeyDown event is triggered when the user presses a Key.
 		act.moveToElement(ele1towrite).click().keyDown(Keys.SHIFT).sendKeys("Hello").build().perform();
