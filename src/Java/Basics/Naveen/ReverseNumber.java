@@ -6,6 +6,8 @@ public class ReverseNumber {
 		
 		int num=5987;
 		int revString=0;
+		StringBuilder rev=new StringBuilder(num).reverse();
+		System.out.println(rev);
 		
 		while(num!=0) {
 			

@@ -24,7 +24,7 @@ public class PrintRectangle {
 		// Driver code 
 		public static void main(String args[]) 
 		{ 
-			int h = 10, w = 20; 
+			int h = 5, w = 5; 
 			printRectangle(h, w) ; 
 		} 
 	} 

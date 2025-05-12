@@ -8,6 +8,7 @@ public class ArrayConversion {
 	public static void main(String[] args) {
 
 		String[] names = { "a", "b", "c" };
+		
 
 		String combine = String.join("+", names);
 

@@ -3,7 +3,7 @@ package SeleniumBasics;
 public class ParameterReturn {
 
 	public static void main(String[] args) {
-		// TODO Auto-generated method stub
+		
 		ParameterReturn par = new ParameterReturn();  //-- same class 
 		Parameter par1 = new Parameter();             //-- Different class
 		

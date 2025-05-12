@@ -8,7 +8,7 @@ public class AdvancedIF_Exception {
 	static int maxCount = 15;
 
 	
-	public static  void clean(int i) {
+	public static void clean(int i) {
 
 		if (maxCount > i && i > 0) {
 

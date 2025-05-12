@@ -18,12 +18,6 @@ public class Capitalize_string {
 		
 		String d= "dileep";
 		
-//		String aa = null;
-//		for(int i=0; i<d.length();i++) {
-//			
-//			 aa=d.toUpperCase();
-//			
-//		}
 		String dd=d.toUpperCase();
 		System.out.println(dd);
 	

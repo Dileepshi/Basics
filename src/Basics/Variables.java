@@ -11,7 +11,7 @@ public class Variables {
 		float marks = (float) 60.52;
 		float marks1 = 60.52f;
 		double mymarks = 30.52;
-		int mymarks1 = (int) 30.52;
+		int mymarks1 =  (int) 30.52;
 
 		System.out.println(c);
 		System.out.println(d);

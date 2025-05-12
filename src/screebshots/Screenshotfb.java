@@ -13,6 +13,12 @@ import library.Utility;
 
 public class Screenshotfb {
 	@Test
+	
+	// Note : DesiredCapabilities is deprecated in Selenium 4.
+	//Now it's recommended to use Options classes instead:
+
+
+
 	public void openfb() throws Exception {
 		System.setProperty("webdriver.chrome.driver", 
 				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver.exe");

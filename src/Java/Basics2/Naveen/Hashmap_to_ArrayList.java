@@ -15,12 +15,18 @@ public class Hashmap_to_ArrayList {
 		maps.put("C", 1);
 		maps.put("D", 1);
 
-		Iterator it = maps.entrySet().iterator();
+		Iterator it = maps.entrySet().iterator(); // this will give both key value
+		Iterator<String> itss = maps.keySet().iterator();
+		 
+		 while (itss.hasNext()) {
+
+				System.out.println(" 1 -- > " + itss.next());
+			}
 
 
 		while (it.hasNext()) {
 
-			System.out.println(" 1 -- > " + it.next());
+			System.out.println(" 1.5 -- > " + it.next());
 		}
 
 		// convert hashmap Keys to arraylist

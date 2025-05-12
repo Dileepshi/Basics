@@ -5,14 +5,13 @@ public class Dowhile {
 	public static void main(String[] args) {
 		// this executes at least once
 		int ticket = 27;
-		
-		do{
+
+		do {
 			System.out.println("ticket is " + ticket);
 			ticket++;
-		} 
-		
-		while (ticket<=25);
+		}
 
+		while (ticket <= 25);
 	}
 
 }

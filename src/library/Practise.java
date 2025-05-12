@@ -1,12 +1,7 @@
 package library;
 
 import java.util.HashMap;
-import java.util.Map.Entry;
-import java.util.Set;
 
-import org.openqa.selenium.JavascriptExecutor;
-import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.WebElement;
 import org.testng.annotations.Test;
 
 public class Practise {

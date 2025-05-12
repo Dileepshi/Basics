@@ -31,7 +31,7 @@ public class PrimeNumber {
 			
 			if (isPrime(i)) {
 				
-				System.out.println(i+ " ");
+				System.out.print(i+ "  ");
 			}
 		}
 	}

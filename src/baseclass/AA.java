@@ -17,16 +17,17 @@ public class AA {
 		Calendar today = Calendar.getInstance();
 		DateFormat format = new SimpleDateFormat("yyyy/MM/dd");
 		today.add(Calendar.DAY_OF_YEAR, 1);
+		
 		nextDate = format.format(today.getTime());
         String Month=nextDate.split("/")[1];
-        String text =null;
+        String thismonth =null;
         if(Integer.valueOf(Month) < 10) {
         	
-        	text=Month.substring(1);
+        	thismonth=Month.substring(1);
         }
         Month.toString();
         String date=nextDate.split("/")[2];
         System.out.println(date);
-        System.out.println(text);
+        System.out.println(thismonth);
 	}
 }
