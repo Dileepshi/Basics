@@ -6,6 +6,8 @@ import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
 import org.openqa.selenium.chrome.ChromeDriver;
 
+import io.github.bonigarcia.wdm.WebDriverManager;
+
 public class Autodropdown {
 
 	// driver.close(); will close the current tab
@@ -14,9 +16,10 @@ public class Autodropdown {
 
 	public static void main(String[] args) throws InterruptedException {
 
-		System.setProperty("webdriver.chrome.driver",
-				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver79.exe");
+		WebDriverManager.chromedriver().setup();
+		
 		WebDriver driver = new ChromeDriver();
+		driver = new ChromeDriver();
 		driver.get("https://www.makemytrip.com/");
 		WebElement source = driver.findElement(By.id("hp-widget__sfrom"));
 		source.clear();

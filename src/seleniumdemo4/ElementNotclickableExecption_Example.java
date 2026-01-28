@@ -1,4 +1,5 @@
 package seleniumdemo4;
+import java.time.Duration;
 import java.util.concurrent.TimeUnit;
 
 import org.openqa.selenium.By;
@@ -11,19 +12,33 @@ import org.openqa.selenium.support.ui.WebDriverWait;
 import org.testng.annotations.Test;
 
 public class ElementNotclickableExecption_Example {
+	
+	//Most Common Interview Exceptions (Must Remember)
+
+	//NoSuchElementException
+
+	//StaleElementReferenceException
+
+	//TimeoutException
+
+	//ElementNotInteractableException
+
+	//InvalidSelectorException
+
+	//NoAlertPresentException
 
 	@Test
 	public void test() {
 		System.setProperty("webdriver.chrome.driver", "");
 		WebDriver driver = new ChromeDriver();
 		JavascriptExecutor js = (JavascriptExecutor) driver;
-		driver.manage().timeouts().implicitlyWait(3, TimeUnit.SECONDS);
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		// Element is loaded in DOM, but it is overlapped by another element
 		// Element is not visible because of another element
 		driver.get("https://www.freecrm.com/index.html");
 
 		driver.findElement(By.name("username")).sendKeys("testing");
-		WebDriverWait wait = new WebDriverWait(driver, 3);
+		WebDriverWait wait = new WebDriverWait(driver,Duration.ofSeconds(10));
 		
 		// this is used for - waits till this element is not visible for the time specified. if its invible later it will click login button
 		boolean invisible = wait.until(ExpectedConditions.invisibilityOfElementLocated(By.id("preloader")));

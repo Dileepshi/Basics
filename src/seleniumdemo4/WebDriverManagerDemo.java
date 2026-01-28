@@ -11,7 +11,7 @@ public class WebDriverManagerDemo {
 
 	public static void main(String[] args) {
 		//ChromeOptions chromeOptions = new ChromeOptions();
-		//WebDriverManager.chromedriver().setup();
+		WebDriverManager.chromedriver().setup();
 		WebDriver driver = new ChromeDriver();
 		
 		// Navigate to the demoqa website

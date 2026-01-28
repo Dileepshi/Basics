@@ -8,7 +8,6 @@ public class Chromedriver implements Webdriver{
 	}
 	
 	
-	
 
 	@Override
 	public void get(String url) {

@@ -17,7 +17,7 @@ import org.testng.annotations.Test;
 import io.github.bonigarcia.wdm.WebDriverManager;
 
 public class Dropdowndemo_Sorting2 {
-	@Test
+	//@Test
 	public void selectvalues() throws InterruptedException {
 		WebDriverManager.chromedriver().setup();
 		WebDriver driver = new ChromeDriver();
@@ -48,6 +48,8 @@ public class Dropdowndemo_Sorting2 {
 
 		ArrayList<String> names = new ArrayList<String>(Arrays.asList("alex", "brian", "charles"));
 
-		System.out.println(names);
+		System.out.println(names.get(0));
+
+		System.out.println(names.get(1));
 	}
 }

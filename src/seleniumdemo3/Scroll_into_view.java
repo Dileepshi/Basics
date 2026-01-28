@@ -21,7 +21,7 @@ public class Scroll_into_view {
 
 		JavascriptExecutor je = (JavascriptExecutor) driver;
 		WebElement element = driver.findElement(By.xpath("//*[@id='mCSB_9_container']/ul/li[1]/h2"));
-		je.executeScript("arguments[0].scrollIntoView(true);", element);
+		je.executeScript("arguments[0].scrollIntoView(true);", element); // arguments[0]  refers to the first parameter passed to the script — here, it’s the element
 		System.out.println("Text is " + element.getText());
 
 	}

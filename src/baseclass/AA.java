@@ -25,7 +25,7 @@ public class AA {
         	
         	thismonth=Month.substring(1);
         }
-        Month.toString();
+        //Month.toString();
         String date=nextDate.split("/")[2];
         System.out.println(date);
         System.out.println(thismonth);

@@ -1,54 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="1" passed="0" failed="0" skipped="1">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-05-08T11:23:30 IST" name="Default suite" finished-at="2025-05-08T11:23:30 IST" duration-ms="109">
+  <suite started-at="2026-01-19T22:20:55 IST" name="Default suite" finished-at="2026-01-19T22:20:55 IST" duration-ms="67">
     <groups>
     </groups>
-    <test started-at="2025-05-08T11:23:30 IST" name="Default test" finished-at="2025-05-08T11:23:30 IST" duration-ms="109">
-      <class name="Basics.AdvancedIF_Exception">
-        <test-method signature="run()[pri:0, instance:Basics.AdvancedIF_Exception@7e07db1f]" started-at="2025-05-08T11:23:30 IST" name="run" finished-at="2025-05-08T11:23:30 IST" duration-ms="21" status="SKIP">
-          <exception class="org.testng.SkipException">
-            <message>
-              <![CDATA[wrong value]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[org.testng.SkipException: wrong value
-at Basics.AdvancedIF_Exception.clean(AdvancedIF_Exception.java:18)
-at Basics.AdvancedIF_Exception.run(AdvancedIF_Exception.java:25)
-at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
-at java.base/java.lang.reflect.Method.invoke(Method.java:580)
-at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
-at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
-at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
-at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
-at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
-at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
-at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1596)
-at org.testng.TestRunner.privateRun(TestRunner.java:739)
-at org.testng.TestRunner.run(TestRunner.java:614)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
-at org.testng.SuiteRunner.run(SuiteRunner.java:312)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
-at org.testng.TestNG.runSuites(TestNG.java:1112)
-at org.testng.TestNG.run(TestNG.java:1079)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
-]]>
-            </full-stacktrace>
-          </exception> <!-- org.testng.SkipException -->
+    <test started-at="2026-01-19T22:20:55 IST" name="Default test" finished-at="2026-01-19T22:20:55 IST" duration-ms="67">
+      <class name="seleniumdemo5.FailedCases1">
+        <test-method signature="Testing()[pri:0, instance:seleniumdemo5.FailedCases1@74f0ea28]" started-at="2026-01-19T22:20:55 IST" name="Testing" finished-at="2026-01-19T22:20:55 IST" duration-ms="12" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- run -->
-      </class> <!-- Basics.AdvancedIF_Exception -->
+        </test-method> <!-- Testing -->
+      </class> <!-- seleniumdemo5.FailedCases1 -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>

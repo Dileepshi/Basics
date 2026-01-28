@@ -31,7 +31,46 @@
 	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/apache-httpcomponents-httpcore.jar"/>
 	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/httpclient-cache-4.5.3.jar"/>
 	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/lib/listenablefuture-9999.0-empty-to-avoid-conflict-with-guava.jar"/>
-	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-server-standalone-3.141.59.jar"/>
-	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER">
+		<attributes>
+			<attribute name="module" value="true"/>
+		</attributes>
+	</classpathentry>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-api-4.16.1.jar" sourcepath="C:/Users/dileep.ks/.m2/repository/org/seleniumhq/selenium/selenium-api/4.16.1/selenium-api-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-api-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-chrome-driver-4.16.1.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-chrome-driver-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-chromium-driver-4.16.1.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-chromium-driver-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-devtools-v85-4.16.1.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-devtools-v85-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-devtools-v118-4.16.1.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-devtools-v118-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-devtools-v119-4.16.1.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-devtools-v119-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-devtools-v120-4.16.1.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-devtools-v120-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-edge-driver-4.16.1.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-edge-driver-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-firefox-driver-4.16.1.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-firefox-driver-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-http-4.16.1.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-http-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-ie-driver-4.16.1.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-ie-driver-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-java-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-manager-4.16.1.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-manager-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-os-4.16.1.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-os-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-remote-driver-4.16.1.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-remote-driver-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-safari-driver-4.16.1.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-safari-driver-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-support-4.16.1.jar" sourcepath="C:/Users/dileep.ks/.m2/repository/org/seleniumhq/selenium/selenium-support/4.16.1/selenium-support-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1/selenium-support-4.16.1-sources.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/httpclient5-5.3-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/httpcore5-5.3-javadoc.jar"/>
+	<classpathentry kind="lib" path="D:/Automation/SeleniumJars/selenium-java-4.16.1.jar"/>
 	<classpathentry kind="output" path="bin"/>
 </classpath>

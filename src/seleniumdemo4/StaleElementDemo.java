@@ -1,5 +1,6 @@
 package seleniumdemo4;
 
+import java.time.Duration;
 import java.util.concurrent.TimeUnit;
 
 import org.openqa.selenium.By;
@@ -19,7 +20,7 @@ public class StaleElementDemo {
 		System.setProperty("webdriver.chrome.driver",
 				"D:\\Automation\\Drivers\\chromedriver_win32\\chromedriver83.exe");
 		WebDriver driver = new ChromeDriver();
-		driver.manage().timeouts().implicitlyWait(3, TimeUnit.SECONDS);
+		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		driver.get("https://learn.letskodeit.com/p/practice");
 		WebElement checkboxElement = driver.findElement(By.id("bmwcheck"));
 		

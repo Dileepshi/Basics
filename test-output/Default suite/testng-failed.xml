@@ -3,11 +3,11 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Basics.AdvancedIF_Exception">
+      <class name="seleniumdemo5.FailedCases1">
         <methods>
-          <include name="run"/>
+          <include name="Testing"/>
         </methods>
-      </class> <!-- Basics.AdvancedIF_Exception -->
+      </class> <!-- seleniumdemo5.FailedCases1 -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

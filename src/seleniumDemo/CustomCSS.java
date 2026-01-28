@@ -18,7 +18,7 @@ public class CustomCSS {
 	//8)comma in css
 	//div.name,input#password
 	//9) parent child
-	// xpath - //ul[@id='categories']//li
+	// xpath - //ul[@id='categories']/li
 	// css  -  ul#categories>li
 	
 	//10)first of type in css
@@ -28,7 +28,7 @@ public class CustomCSS {
 	// 11) nth of type>li:nth-of-type(1)
 	 //    nth of type>li:nth-of-type(5)
 	
-	//12 ) sibling 
+	//12 ) sibling --  used to select an element that immediately follows another specified element and shares the same parent.
 	// div.username+div.password     
 	
 	//13) to exclude one element if 2 elements of same attribute

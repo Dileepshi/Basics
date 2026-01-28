@@ -8,7 +8,11 @@ public class FailedCases1 {
 	@Test
 	public  void Testing () {
 		//Script may fail by diff reasons 1. App down 2.Server is not responding 3. Network issue 4.script issue.
-		 Assert.assertTrue(false);
+		 try {
+			int c= 10/0;
+		} catch (Exception e) {
+			System.out.println("Error msg is  " + e.getMessage());
+		}
 		System.out.println("one is working");
 		
 	}

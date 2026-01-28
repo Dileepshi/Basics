@@ -19,7 +19,7 @@ public class Palindrome {
 			int n= num % 10 ;
 			
 			rev =(rev*10)+n;
-			num= num /10;
+			num= num /10;  
 		}
 		
 		if(actualnum==rev) {

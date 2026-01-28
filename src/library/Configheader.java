@@ -11,7 +11,7 @@ public class Configheader {
 	public Configheader() {
 
 		try {
-			File src = new File("./Configuration/Config.Property");
+			File src = new File("./Configuration/Config1.properties");
 			FileInputStream Fil = new FileInputStream(src);
 			pro = new Properties();
 			pro.load(Fil);

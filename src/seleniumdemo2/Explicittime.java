@@ -1,5 +1,9 @@
 package seleniumdemo2;
 
+
+
+import java.time.Duration;
+
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.WebElement;
@@ -17,7 +21,9 @@ public class Explicittime {
 		driver.get("http://seleniumpractise.blogspot.com/2016/08/how-to-use-explicit-wait-in-selenium.html");
 		//driver.manage().timeouts().implicitlyWait(30, TimeUnit.SECONDS);-- this is for implicit wait
 		driver.findElement(By.xpath(".//button[text()='Click me to start timer']")).click();
-		WebDriverWait wait  = new WebDriverWait(driver , 30);
+		
+		WebDriverWait wait  = new WebDriverWait(driver , Duration.ofSeconds(10));
+	
 		WebElement ele = wait.until(ExpectedConditions.visibilityOfElementLocated(By.xpath(".//p[text()='WebDriver']]")));// this element displays slowly on UI
 
 		

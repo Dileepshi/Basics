@@ -7,7 +7,7 @@ import org.testng.annotations.Test;
 public class Practise {
 	
 	
-	public static HashMap<String, String> users (){
+	public static HashMap<String, String> user (){
 		
 		HashMap<String , String> userss= new HashMap<String , String>();
 		userss.put("a", "Dils_thri");
@@ -18,7 +18,7 @@ public class Practise {
 	@Test
 	public void play() {
 		
-		String[] aa = Practise.users().get("a").split("_");
+		String[] aa = Practise.user().get("a").split("_");
 		
 
 		System.out.println(aa[1]);
